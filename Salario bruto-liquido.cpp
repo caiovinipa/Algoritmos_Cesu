@@ -13,8 +13,8 @@ main(){
 		double INSS = salariobruto * percentualINSS / 100;
 		double IR = salariobruto * percentualIR / 100;
 	
-		printf("INSS: R$ %.2f", &INSS);
-		printf("\nIR: R$ %.2f", &IR);
+		printf("INSS: R$ %.2f", INSS);
+		printf("\nIR: R$ %.2f", IR);
 		salarioliquido = salariobruto - INSS - IR;
-	printf("\nSalário líquido: R$ %.2f", &salarioliquido);
+	printf("\nSalário líquido: R$ %.2f", salarioliquido);
 }
